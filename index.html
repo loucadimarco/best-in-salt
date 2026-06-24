@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Best in Salt - Championnat 1v1 WoW TBC</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">Powered by Pezka</p>
+
+      <h1>Best in Salt | 1v1 Championship</h1>
+
+      <p class="muted">
+        Bienvenue sur la page de test du championnat 1v1 de la guilde
+        <strong>Best In Slot</strong>.
+        Le but est simple : organiser des duels fun, compétitifs, un peu salés,
+        mais toujours dans le respect et la bonne ambiance.
+      </p>
+
+      <p class="muted">
+        Pour cette première version, tout est géré via discord. Les inscriptions,
+        les matchs et les résultats passent par Discord, puis sont publiés ici par
+        magie.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Comment participer ?</h2>
+
+      <p class="muted">
+        Pour rejoindre le championnat, envoie simplement un message privé Discord
+        à l'organisateur (pezka_) avec ton pseudo en jeu, ta classe et ta spé.
+      </p>
+
+      <p class="muted">
+        Une fois inscrit, ton nom apparaîtra dans la liste des joueurs. Les matchs
+        seront ensuite publiés officiellement sur cette page et annoncés sur Discord.
+      </p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Joueurs inscrits</h2>
+        <p class="muted">
+          Liste des joueurs actuellement inscrits au championnat.
+        </p>
+        <div id="players-list"></div>
+      </article>
+
+      <article class="card">
+        <h2>Classement</h2>
+        <p class="muted">
+          Le classement est mis à jour après validation des résultats.
+          Chaque victoire rapporte 3 points.
+        </p>
+        <div id="ranking"></div>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Matchs officiels en cours</h2>
+
+      <p>
+        Ces matchs sont les matchs officiels actuellement à jouer.
+        Les résultats doivent être envoyés à l'organisateur après le duel.
+      </p>
+
+      <div id="matches"></div>
+    </section>
+
+    <section class="card">
+      <h2>Règles rapides</h2>
+
+      <p>
+        Les règles sont volontairement simples pour cette phase de test :
+      </p>
+
+      <ul class="rules-list">
+        <li>Les matchs se jouent en BO3.</li>
+        <li>Les matchs sont annoncés par Pezka sur discord et ici.</li>
+        <li>Les deux joueurs se contactent pour trouver un créneau.</li>
+        <li>Le résultat doit être envoyé à pezka_ après le match.</li>
+        <li>Le fair-play est obligatoire, même quand ça devient salé.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Historique des matchs</h2>
+
+      <p>
+        Tous les anciens résultats sont conservés ici. Ils comptent toujours pour
+        le classement général du championnat.
+      </p>
+
+      <div id="match-history"></div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
